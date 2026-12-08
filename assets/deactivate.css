@@ -1,0 +1,5 @@
+/* Sealmark: dialog shown on the Plugins screen before turning Sealmark off. */
+.sealmark-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, .5); z-index: 100000; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.sealmark-modal[hidden] { display: none; }
+.sealmark-modal-box { background: #fff; max-width: 520px; width: 100%; padding: 8px 24px 16px; border-radius: 4px; box-shadow: 0 8px 30px rgba(0, 0, 0, .3); }
+.sealmark-modal-buttons { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }

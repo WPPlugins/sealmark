@@ -1,0 +1,8 @@
+/* Sealmark: Watermark column in the Media Library and status in the image details. */
+.column-sealmark { width: 14%; }
+.sealmark-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; background: #c3c4c7; }
+.sealmark-s-watermarked .sealmark-dot { background: #00a32a; }
+.sealmark-s-partial .sealmark-dot,
+.sealmark-s-skipped .sealmark-dot { background: #dba617; }
+.sealmark-s-failed .sealmark-dot { background: #d63638; }
+.sealmark-why { display: block; color: #50575e; font-size: 12px; }

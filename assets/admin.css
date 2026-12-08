@@ -1,0 +1,58 @@
+.sealmark-intro { max-width: 760px; font-size: 14px; }
+.sealmark-add { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
+.sealmark-presets { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-left: 12px; }
+.sealmark-presets-label { color: #50575e; }
+.sealmark-list { display: flex; flex-direction: column; gap: 12px; max-width: 980px; }
+.sealmark-empty { font-style: italic; color: #50575e; }
+
+.sealmark-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 12px 16px 8px; }
+.sealmark-card-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #f0f0f1; margin-bottom: 10px; }
+.sealmark-name { flex: 1 1 200px; font-weight: 600; }
+.sealmark-badge { background: #f0f6fc; color: #2271b1; border-radius: 3px; padding: 2px 8px; font-size: 12px; font-weight: 600; }
+.sealmark-toggle { white-space: nowrap; }
+.sealmark-card-tools { margin-left: auto; display: inline-flex; gap: 10px; }
+.sealmark-card-tools .button-link { font-size: 16px; text-decoration: none; }
+.sealmark-card-tools .sealmark-delete { font-size: 13px; color: #b32d2e; }
+
+.sealmark-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px 20px; }
+.sealmark-wide { grid-column: 1 / -1; }
+.sealmark-field > label:first-child, .sealmark-label { display: block; font-weight: 600; margin-bottom: 4px; }
+.sealmark-range-row { display: flex; gap: 8px; align-items: center; }
+.sealmark-range-row input[type=range] { flex: 1; }
+.sealmark-logo-preview img { max-width: 160px; max-height: 80px; vertical-align: middle; margin-right: 8px; background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 0 0 / 12px 12px; }
+.sealmark-more summary { cursor: pointer; color: #2271b1; margin: 4px 0 8px; }
+
+.sealmark-card[data-type=text] .sealmark-only-image,
+.sealmark-card[data-type=image] .sealmark-only-text { display: none; }
+
+.sealmark-preview { max-width: 980px; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 10px 16px 14px; margin-bottom: 16px; position: sticky; top: 40px; z-index: 5; }
+.sealmark-preview-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
+.sealmark-preview-note { color: #50575e; margin-right: auto; }
+.sealmark-preview-frame { text-align: center; min-height: 60px; }
+.sealmark-preview-img { max-width: 100%; max-height: 240px; border-radius: 2px; transition: opacity .15s; }
+.sealmark-preview.is-loading .sealmark-preview-img { opacity: .6; }
+.sealmark-preview-msg { color: #b32d2e; margin: 6px 0 0; }
+.sealmark-preview-msg:empty { display: none; }
+
+@media (max-width: 600px) {
+	.sealmark-preview { position: static; }
+	.sealmark-presets { margin-left: 0; }
+	.sealmark-card-tools { margin-left: 0; }
+}
+.sealmark-wrap [hidden] { display: none !important; }
+
+.sealmark-bulk-start { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+.sealmark-job { max-width: 760px; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 4px 16px 12px; margin-top: 16px; }
+.sealmark-bar { height: 14px; background: #f0f0f1; border-radius: 7px; overflow: hidden; }
+.sealmark-bar span { display: block; height: 100%; width: 0; background: #2271b1; transition: width .3s; }
+.sealmark-problems ul { list-style: disc; margin-left: 20px; }
+.sealmark-status h2 { margin-top: 24px; }
+.sealmark-checks { max-width: 900px; }
+.sealmark-checks .sealmark-check-icon { width: 24px; }
+.sealmark-check-ok .dashicons { color: #00a32a; }
+.sealmark-check-warn .dashicons { color: #dba617; }
+.sealmark-check-fail .dashicons { color: #d63638; }
+.sealmark-check-info .dashicons { color: #2271b1; }
+.sealmark-steps li.is-ok::marker { color: #00a32a; }
+.sealmark-steps li.is-bad { color: #b32d2e; font-weight: 600; }
+.sealmark-selftest-img { max-width: 100%; max-height: 260px; border-radius: 2px; }
